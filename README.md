@@ -1,7 +1,17 @@
 # Website Break Reminder
 
 A Chromium Manifest V3 extension that places a blurred reminder over YouTube,
-TikTok, and Bilibili pages after a shared timer expires.
+TikTok, Bilibili, and selected Bangladeshi news pages after a shared timer
+expires.
+
+The curated news-site list includes Prothom Alo, bdnews24.com, The Daily Star,
+Dhaka Tribune, New Age, The Business Standard, The Financial Express, Daily Sun,
+Bangladesh Pratidin, Kaler Kantho, Jugantor, Ittefaq, Samakal, Bangla Tribune,
+Jago News, Banglanews24, RisingBD, Daily Janakantha, Daily Observer, Dhaka Post,
+Desh Rupantor, Amader Shomoy, BSS, UNB, Daily Inqilab, Naya Diganta, and the
+Somoy, Jamuna, Channel 24, Ekattor, News 24, NTV, RTV, Channel i, DBC, and
+Independent news sites. The list is curated, not an automatic detector of every
+Bangladeshi publisher.
 
 ## Install for development
 

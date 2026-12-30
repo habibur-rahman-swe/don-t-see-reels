@@ -3,7 +3,8 @@
 ## Purpose
 
 A small Chromium browser extension that interrupts extended visits to YouTube,
-TikTok, and Bilibili with a user-configured quote.
+TikTok, Bilibili, and a curated selection of Bangladeshi news websites with a
+user-configured quote.
 
 ## User experience
 
@@ -16,6 +17,8 @@ TikTok, and Bilibili with a user-configured quote.
 - Closing the last matching tab resets the timer.
 - Incognito tabs are supported when the user enables the extension's incognito
   access in the browser.
+- News-site coverage is limited to the curated domains listed in `README.md`;
+  it does not automatically identify every Bangladeshi news publisher.
 
 ## Implementation
 

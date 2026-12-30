@@ -1,4 +1,45 @@
 const ALARM_NAME = "break-reminder";
+const WATCHED_DOMAINS = [
+  "youtube.com",
+  "tiktok.com",
+  "bilibili.com",
+  "prothomalo.com",
+  "bdnews24.com",
+  "thedailystar.net",
+  "dhakatribune.com",
+  "newagebd.net",
+  "tbsnews.net",
+  "thefinancialexpress.com.bd",
+  "daily-sun.com",
+  "bangladeshpratidin.com",
+  "kalerkantho.com",
+  "jugantor.com",
+  "ittefaq.com.bd",
+  "samakal.com",
+  "banglatribune.com",
+  "jagonews24.com",
+  "banglanews24.com",
+  "risingbd.com",
+  "dailyjanakantha.com",
+  "dailyobserverbd.com",
+  "dhakapost.com",
+  "deshrupantor.com",
+  "dainikamadershomoy.com",
+  "bssnews.net",
+  "unb.com.bd",
+  "dailyinqilab.com",
+  "dailynayadiganta.com",
+  "somoynews.tv",
+  "jamuna.tv",
+  "channel24bd.tv",
+  "ekattor.tv",
+  "news24bd.tv",
+  "ntvbd.com",
+  "rtvonline.com",
+  "channelionline.com",
+  "dbcnews.tv",
+  "independent24.com"
+];
 const DEFAULT_SETTINGS = {
   delayMinutes: 20,
   quote: "Take a breath. Your time is yours."
@@ -16,7 +57,7 @@ function isWatchedUrl(url) {
     }
 
     const hostname = parsedUrl.hostname.toLowerCase();
-    return ["youtube.com", "tiktok.com", "bilibili.com"].some(
+    return WATCHED_DOMAINS.some(
       (domain) => hostname === domain || hostname.endsWith(`.${domain}`)
     );
   } catch (error) {
