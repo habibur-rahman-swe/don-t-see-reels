@@ -3,6 +3,8 @@ const WATCHED_DOMAINS = [
   "youtube.com",
   "tiktok.com",
   "bilibili.com",
+  "cricinfo.com",
+  "espncricinfo.com",
   "prothomalo.com",
   "bdnews24.com",
   "thedailystar.net",

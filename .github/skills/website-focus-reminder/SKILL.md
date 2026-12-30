@@ -1,6 +1,6 @@
 ---
 name: website-focus-reminder
-description: Maintain the Chromium extension that reminds users to take a break from video sites and selected Bangladeshi news sites.
+description: Maintain the Chromium extension that reminds users to take a break from video, cricket, and selected Bangladeshi news sites.
 ---
 
 # Website Focus Reminder
@@ -9,8 +9,9 @@ Use this guidance when changing this extension.
 
 ## Product behavior
 
-- Keep a single shared timer across YouTube, TikTok, Bilibili, and the curated
-  Bangladesh news domains in the manifest and service worker.
+- Keep a single shared timer across YouTube, TikTok, Bilibili, Cricinfo
+  (`cricinfo.com` and `espncricinfo.com`), and the curated Bangladesh news
+  domains in the manifest and service worker.
 - The timer runs whenever at least one matching tab is open; it does not depend
   on which matching tab is active.
 - When the delay elapses, show the configured quote over every matching page
