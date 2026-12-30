@@ -1,8 +1,8 @@
 # Website Break Reminder
 
-A Chromium Manifest V3 extension that places a blurred reminder over YouTube,
-TikTok, Bilibili, Cricinfo (`cricinfo.com` and `espncricinfo.com`), and selected
-Bangladeshi news pages after a shared timer expires.
+A Chromium Manifest V3 extension that places a blurred reminder over Facebook,
+YouTube, TikTok, Bilibili, Cricinfo (`cricinfo.com` and `espncricinfo.com`), and
+selected Bangladeshi news pages after a shared timer expires.
 
 The curated news-site list includes Prothom Alo, bdnews24.com, The Daily Star,
 Dhaka Tribune, New Age, The Business Standard, The Financial Express, Daily Sun,

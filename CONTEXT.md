@@ -2,9 +2,9 @@
 
 ## Purpose
 
-A small Chromium browser extension that interrupts extended visits to YouTube,
-TikTok, Bilibili, Cricinfo, and a curated selection of Bangladeshi news websites
-with a user-configured quote.
+A small Chromium browser extension that interrupts extended visits to Facebook,
+YouTube, TikTok, Bilibili, Cricinfo, and a curated selection of Bangladeshi news
+websites with a user-configured quote.
 
 ## User experience
 
@@ -20,6 +20,7 @@ with a user-configured quote.
 - News-site coverage is limited to the curated domains listed in `README.md`;
   it does not automatically identify every Bangladeshi news publisher.
 - Cricinfo pages on `cricinfo.com` and `espncricinfo.com` are both watched.
+- Facebook pages on `facebook.com` and its subdomains are watched.
 
 ## Implementation
 
